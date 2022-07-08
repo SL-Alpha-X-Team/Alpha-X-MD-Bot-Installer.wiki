@@ -1,3 +1,7 @@
+### What is **Localhost** 🙄 [ Guide ]
+
+> Localhost is the hostname or the computer that is currently in use to run a program, in which the computer has the role as a virtual server. In web development, you can develop a server by editing the code in the localhost and exporting your data to the server.
+
 ## Run as **Localhost** 🎉
 
 ```sh
