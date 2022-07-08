@@ -13,7 +13,7 @@ But we will continue to give **updates.** ⚙️
 That's why we created v2 to be able to run as **[localhost](https://github.com/SL-Alpha-X-Team/Alpha-X-MD-Bot-Installer/wiki/Local-Host)**, which was not available in v1. 😎
 
 ### Is V2 safe?
-> **Yes**, because this is something through a whatsapp api **[baileys](https://github.com/adiwajshine/baileys)**, we have not made this anywhere to get your information.
+> **Yes**, because this is something through a whatsapp api **[baileys](https://github.com/adiwajshing/baileys)**, we have not made this anywhere to get your information.
 If you have doubts about it, there is no problem.
 You can go to your **whatsapp linked devices** and **log out** at any time. 😌
 
