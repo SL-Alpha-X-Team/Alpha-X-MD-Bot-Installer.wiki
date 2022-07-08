@@ -1,1 +1,0 @@
-# Welcome to Alpha-X-Project [ V2 ] Wiki 🎐
