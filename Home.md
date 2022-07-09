@@ -11,6 +11,7 @@ But we will continue to give **updates.** ⚙️
 ### How to deploy V2?
 > Now many deploy websites are **banning whatsapp and telegram bots**, because of that it is not easy to deploy bots. 🙄
 That's why we created v2 to be able to run as **[localhost](https://github.com/SL-Alpha-X-Team/Alpha-X-MD-Bot-Installer/wiki/Local-Host)**, which was not available in v1. 😎
+Don't worry it is not the one and only option 👐🏻
 
 ### Is V2 safe?
 > **Yes**, because this is something through a whatsapp api **[baileys](https://github.com/adiwajshing/baileys)**, we have not made this anywhere to get your information.
