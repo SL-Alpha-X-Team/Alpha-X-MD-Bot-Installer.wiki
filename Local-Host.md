@@ -1,8 +1,8 @@
-### What is **Localhost** 🙄 [ Guide ]
+# What is **Localhost** 🙄 [ Guide ]
 
 > Localhost is the hostname or the computer that is currently in use to run a program, in which the computer has the role as a virtual server. In web development, you can develop a server by editing the code in the localhost and exporting your data to the server.
 
-## Run as **Localhost** 🎉
+# Run as **Localhost** 🎉
 
 > Open **Terminal** on your device and run above commands 🤜🏻
 
@@ -24,7 +24,7 @@ npm install
 npm install supervisor -g
 ```
 
-> **﹝⚙️﹞Configs:** go to `DATABASE` folder and edit `ConfigDB.json` - fill with your informations ( skip __SESSION__ )
+> **﹝⚙️﹞Configs:** go to `DATABASE` folder and edit `ConfigDB.json` - fill with your informations.
 
 > **﹝📷️﹞Qr:** `node qr.js`
 
