@@ -4,6 +4,8 @@
 
 ## Run as **Localhost** 🎉
 
+> Open **Terminal** on your device and run above commands 🤜🏻
+
 ```sh
 # Install NodeJs, git and ffmpeg 📜
 
