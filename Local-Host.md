@@ -21,7 +21,9 @@ apt-get install ffmpeg -y
 git clone https://github.com/SL-Alpha-X-Team/Alpha-X-MD-Bot
 cd Alpha-X-MD-Bot
 npm install
-npm install supervisor -g
+npm i -g supervisor
+npm i -g concurrently
+
 ```
 
 > **﹝⚙️﹞Configs:** go to `DATABASE` folder and edit `ConfigDB.json` - fill with your informations.
