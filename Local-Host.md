@@ -26,7 +26,8 @@ npm i -g concurrently
 
 ```
 
-> **﹝⚙️﹞Configs:** go to `DATABASE` folder in your bot files and edit `ConfigDB.json` - fill with your informations. `SESSION` is required 📢
+> **﹝⚙️﹞Configs:** go to `DATABASE` folder in your bot files and edit `ConfigDB.json` - fill with your informations. 
+**SESSION** is required 📢
 
 > **﹝📷️﹞Qr:** `node qr.js`
 
