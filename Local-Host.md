@@ -26,7 +26,7 @@ npm i -g concurrently
 
 ```
 
-> **﹝⚙️﹞Configs:** go to `DATABASE` folder and edit [ConfigDB.json](https://github.com/SL-Alpha-X-Team/Alpha-X-MD-Bot/blob/f2884736d870690f975d2ae738b019275b6a199e/DATABASE/ConfigDB.json#L2) - fill with your informations.
+> **﹝⚙️﹞Configs:** go to `DATABASE` folder in your bot files and edit `ConfigDB.json` - fill with your informations. `SESSION` is required 📢
 
 > **﹝📷️﹞Qr:** `node qr.js`
 
