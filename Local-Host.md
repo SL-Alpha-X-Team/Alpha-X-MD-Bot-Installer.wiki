@@ -6,21 +6,26 @@
 
 > Open **Terminal** on your device and run above commands 🤜🏻
 
+• Install NodeJs, git and ffmpeg 📜
 ```sh
-# Install NodeJs, git and ffmpeg 📜
-
 apt-get update && apt-get -y upgrade
 apt-get install nodejs -y
 apt-get install git -y
 apt-get install ffmpeg -y
+apt-get install yarn -y
+
 ```
 
+• Clone the bot files ☘️
 ```sh
-# Install Bot packages 📦
-
 git clone https://github.com/SL-Alpha-X-Team/Alpha-X-MD-Bot
 cd Alpha-X-MD-Bot
-npm install
+
+```
+
+• Install Bot packages 📦
+```sh
+yarn install --no-audit
 npm i -g supervisor
 npm i -g concurrently
 
