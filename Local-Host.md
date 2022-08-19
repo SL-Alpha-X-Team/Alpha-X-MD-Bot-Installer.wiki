@@ -6,7 +6,7 @@
 
 > Open **Terminal** on your device and run above commands 🤜🏻
 
-• Install NodeJs, git and ffmpeg 📜
+• Install NodeJs, git, yarn and ffmpeg 📜
 ```sh
 apt-get update && apt-get -y upgrade
 apt-get install nodejs -y
